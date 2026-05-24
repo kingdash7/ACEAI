@@ -1,0 +1,19 @@
+{
+  "name": "discord-aura-bot",
+  "version": "1.0.0",
+  "description": "A fun Discord bot with aura system for streamers",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "node bot.js"
+  },
+  "keywords": ["discord", "bot", "aura"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.14.0"
+  },
+  "engines": {
+    "node": "18.x"
+  }
+}
